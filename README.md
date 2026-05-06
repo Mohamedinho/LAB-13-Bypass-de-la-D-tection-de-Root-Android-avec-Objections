@@ -20,13 +20,13 @@ lancez Objection en explore
 
 ## Bypass Java avec Objection:
 
-<img width="424" height="711" alt="5 (1)" src="https://github.com/user-attachments/assets/958cbaff-617b-405e-bdc0-f82be2d622f1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f40bdb0-d776-44e6-b186-47e5bfc341a5" />
 
 Avant le bypass, l’application détecte que l’environnement Android est rooté. Elle affiche une alerte indiquant que le root est détecté et annonce la fermeture de l’application.
 
 <img width="1287" height="512" alt="6" src="https://github.com/user-attachments/assets/18832f22-4a50-4738-8272-7f12f032df15" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f40bdb0-d776-44e6-b186-47e5bfc341a5" />
+<img width="424" height="711" alt="5 (1)" src="https://github.com/user-attachments/assets/958cbaff-617b-405e-bdc0-f82be2d622f1" />
 
 Après l’exécution de `android root disable`, le job de bypass est bien enregistré. Cependant, l’application Uncrackable1 se termine parfois car certaines vérifications sont exécutées très tôt au démarrage. Dans ce cas, l’injection au démarrage ou un script Frida personnalisé est nécessaire.
 
